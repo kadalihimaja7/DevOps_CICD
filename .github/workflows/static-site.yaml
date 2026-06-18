@@ -34,6 +34,7 @@ jobs:
     needs: stage-2-validate-html
     steps:
       - uses: actions/checkout@v3
+      
 
       - name: Install linkchecker
         run: sudo apt-get install -y linkchecker
